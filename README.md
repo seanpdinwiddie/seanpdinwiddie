@@ -1,4 +1,4 @@
-<h1 align="center">I get AI-built apps ready for production.</h1>
+<h1 align="center">Get AI-built apps ready for production.</h1>
 
 <p align="center">
   <strong>Staff Software Engineer</strong>
